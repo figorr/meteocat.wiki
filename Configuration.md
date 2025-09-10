@@ -34,4 +34,6 @@ After installation, you can configure Meteocat directly from the Home Assistant 
 If successful, the device will appear in Home Assistant:  
 ![Device](https://raw.githubusercontent.com/figorr/meteocat/master/images/devices.png)
 
-📌 Continue to [Usage](Usage).
+---
+
+⬅️ [Installation](Installation) | ➡️ [Usage](Usage)
