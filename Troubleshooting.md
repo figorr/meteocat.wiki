@@ -22,3 +22,6 @@
 - **Solution:** Wait and retry later. The integration will continue working with cached data.  
 
 ---
+
+⬅️ [Options](Options) | ➡️ [Contributing](Contributing)
+
