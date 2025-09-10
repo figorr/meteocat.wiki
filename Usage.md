@@ -6,13 +6,13 @@ Once the integration is installed, Meteocat will create multiple entities in you
 
 ## Dynamic Sensors
 These represent real-time weather data.  
-![Dynamic Sensors](https://raw.githubusercontent.com/figorr/meteocat/master/images/dynamic_sensors.png)
+![Dynamic Sensors](images/dynamic_sensors.png)
 
 ---
 
 ## Diagnostic Sensors
 These represent API usage, limits, and diagnostic information.  
-![Diagnostic Sensors](https://raw.githubusercontent.com/figorr/meteocat/master/images/diagnostic_sensors.png)
+![Diagnostic Sensors](images/diagnostic_sensors.png)
 
 ---
 
@@ -23,7 +23,7 @@ These represent API usage, limits, and diagnostic information.
 3. Select `Unit of Measurement`.  
 4. Choose the preferred unit from the dropdown.  
 
-![Change Units](https://raw.githubusercontent.com/figorr/meteocat/master/images/change_units.png)
+![Change Units](images/change_units.png)
 
 📌 You can now fine-tune your Meteocat entities!  
 Next: [Options](Options).

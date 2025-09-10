@@ -98,7 +98,7 @@ You can test your API Key using **Postman** or any software that allows making *
 - **Cause:** Some `assets/*.json` files are missing.  
 - **Solution:** Use the **Regenerate assets** option from the configuration menu.
 
-![alt](https://raw.githubusercontent.com/figorr/meteocat/master/images/options.png)  
+![alt](images/options.png)  
 
 ---
 

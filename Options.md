@@ -20,7 +20,7 @@ Go to:
 
 > ℹ️ If the Meteocat API is unavailable, the integration will still start, and you can retry later.  
 
-![Options](https://raw.githubusercontent.com/figorr/meteocat/master/images/options.png)
+![Options](images/options.png)
 
 📌 If you encounter issues, see [Troubleshooting](Troubleshooting).
 
