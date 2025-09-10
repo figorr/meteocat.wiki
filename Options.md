@@ -23,3 +23,8 @@ Go to:
 ![Options](https://raw.githubusercontent.com/figorr/meteocat/master/images/options.png)
 
 📌 If you encounter issues, see [Troubleshooting](Troubleshooting).
+
+---
+
+⬅️ [Usage](Usage) | ➡️ [Troubleshooting](Troubleshooting)
+
