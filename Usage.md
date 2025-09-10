@@ -25,7 +25,8 @@ These represent API usage, limits, and diagnostic information.
 
 ![Change Units](https://raw.githubusercontent.com/figorr/meteocat/master/images/change_units.png)
 
-📌 You can now fine-tune your Meteocat entities!
+📌 You can now fine-tune your Meteocat entities!  
+Next: [Options](Options).
   
 ---
 
