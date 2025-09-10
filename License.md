@@ -8,3 +8,6 @@ Meteocat for Home Assistant is licensed under the **Apache-2.0 License**.
 By contributing to this repository, you agree that your contributions are licensed under Apache-2.0.
 
 ---
+
+⬅️ [Contributing](Contributing)
+
