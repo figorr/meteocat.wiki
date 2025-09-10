@@ -36,4 +36,9 @@ If successful, the device will appear in Home Assistant:
 
 ---
 
+📌 Continue to [Usage](Usage).
+
+---
+
+
 ⬅️ [Installation](Installation) | ➡️ [Usage](Usage)
