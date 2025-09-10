@@ -1,7 +1,6 @@
 # Meteocat for Home Assistant
 
-![Meteocat Banner](images/banner.png)
-
+![Meteocat Banner](https://raw.githubusercontent.com/figorr/meteocat/master/images/banner.png)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 [![Python version compatibility](https://img.shields.io/pypi/pyversions/meteocat)](https://pypi.org/project/meteocat)
 [![hacs_badge](https://img.shields.io/badge/HACS-Default-orange.svg)](https://github.com/hacs/integration)
