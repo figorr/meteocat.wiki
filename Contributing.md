@@ -28,3 +28,8 @@ We welcome contributions to Meteocat for Home Assistant! 🚀
 ---
 
 📌 See also: [License](License).
+
+---
+
+⬅️ [Troubleshooting](Troubleshooting) | ➡️ [License](License)
+
