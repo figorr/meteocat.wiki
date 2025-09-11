@@ -35,5 +35,5 @@ You can install Meteocat for Home Assistant in three ways:
 
 ---
 
-⬅️ [Home](Home) | ➡️ [Configuration](Configuration)
+⬅️ [Breaking Changes](Breaking-Changes) | ➡️ [Configuration](Configuration)
 

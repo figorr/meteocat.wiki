@@ -1,6 +1,7 @@
 # 📖 Meteocat Wiki
 
 - [🏠 Home](Home)
+- [⚠️ Breaking Changes](Breaking-Changes)
 - [⬇️ Installation](Installation)
 - [⚙️ Configuration](Configuration)
 - [📊 Usage](Usage)
