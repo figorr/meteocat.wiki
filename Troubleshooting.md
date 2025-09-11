@@ -17,19 +17,21 @@ You can test your API Key using **Postman** or any software that allows making *
 
 - **Towns:** [https://api.meteo.cat/referencia/v1/municipis?](https://api.meteo.cat/referencia/v1/municipis?)
 
-![alt](https://private-user-images.githubusercontent.com/77553975/463795759-548c2453-522f-43a3-b99a-c9d89fdf6444.jpeg?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NTc1NDQxMDQsIm5iZiI6MTc1NzU0MzgwNCwicGF0aCI6Ii83NzU1Mzk3NS80NjM3OTU3NTktNTQ4YzI0NTMtNTIyZi00M2EzLWI5OWEtYzlkODlmZGY2NDQ0LmpwZWc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjUwOTEwJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI1MDkxMFQyMjM2NDRaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1hMDI3MjQyMGE2MWY3NzNiYzM4MDIzMGExMjBhMjM0NzgxZjU3ZTMzMzZlOWY3OTlhMDhmN2ZlNzcxNTdiMGRmJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.bAsb5_0bm33ekURJB_W6CBU3pvvH8kOo9AZyoypDYuQ)
+  ![alt](images/postman_towns.png)
 
 
 - **Variables:**  [https://api.meteo.cat/xema/v1/variables/mesurades/metadades](https://api.meteo.cat/xema/v1/variables/mesurades/metadades)
 
-![alt](https://private-user-images.githubusercontent.com/77553975/487426791-913004df-ab95-4fc0-a3b5-aac1f293ed9f.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NTc1NDQzMjksIm5iZiI6MTc1NzU0NDAyOSwicGF0aCI6Ii83NzU1Mzk3NS80ODc0MjY3OTEtOTEzMDA0ZGYtYWI5NS00ZmMwLWEzYjUtYWFjMWYyOTNlZDlmLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTA5MTAlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUwOTEwVDIyNDAyOVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWE1YWU0MDJlNTRiNGE2Nzg1YjBkMTc1MWQ5N2UwMWFjMzM2ODZhOTM4YzI2NDdhM2Q3NTExMmM2YmRlM2MxNGQmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.TZl9FrZopX2PKfi7X5oHXNMfTJICP05GkEksWPKm_7E)
+  ![alt](images/postman_variables.png)
 
 
 - **Symbols:**  [https://api.meteo.cat/referencia/v1/simbols](https://api.meteo.cat/referencia/v1/simbols)
 
-![alt](https://private-user-images.githubusercontent.com/77553975/487432925-b5faf273-c8cd-48d2-a2fd-89ca64804feb.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NTc1NDQzMjksIm5iZiI6MTc1NzU0NDAyOSwicGF0aCI6Ii83NzU1Mzk3NS80ODc0MzI5MjUtYjVmYWYyNzMtYzhjZC00OGQyLWEyZmQtODljYTY0ODA0ZmViLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTA5MTAlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUwOTEwVDIyNDAyOVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWU5YTI4YjIzMjY5NTBkMzg0OTllZDYwNTgzOTMxMzQwYzg0NmZmYTI1NzMzYWNlZTEyMDY4ZjZiNjU4NzA1OTEmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.EyEgCTIQ17KPgP0pjC001xDgQqhKjWAZ3R5OTVQYigI)
+  ![alt](images/postman_symbols.png)
 
 - **Quotes:** [https://api.meteo.cat/quotes/v1/consum-actual](https://api.meteo.cat/quotes/v1/consum-actual)
+
+  ![alt](images/postman_quotes.png)
 
     And you should see something like this:
 
@@ -98,7 +100,7 @@ You can test your API Key using **Postman** or any software that allows making *
 - **Cause:** Some `assets/*.json` files are missing.  
 - **Solution:** Use the **Regenerate assets** option from the configuration menu.
 
-![alt](images/options.png)  
+  ![alt](images/options.png)  
 
 ---
 
