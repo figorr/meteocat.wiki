@@ -30,5 +30,5 @@ Next: [Options](Options).
   
 ---
 
-⬅️ [Configuration](Configuration) | ➡️ [Options](Options)
+⬅️ [Configuration](Configuration) | ➡️ [Extra Attributes](Extra-Attributes)
 

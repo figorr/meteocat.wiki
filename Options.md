@@ -26,5 +26,5 @@ Go to:
 
 ---
 
-⬅️ [Usage](Usage) | ➡️ [Troubleshooting](Troubleshooting)
+⬅️ [Extra Attributes](Extra-Attributes) | ➡️ [Troubleshooting](Troubleshooting)
 
