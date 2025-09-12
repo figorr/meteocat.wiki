@@ -111,5 +111,5 @@ You can test your API Key using **Postman** or any software that allows making *
 
 ---
 
-⬅️ [Options](Options) | ➡️ [Contributing](Contributing)
+⬅️ [Uninstallation](Uninstallation) | ➡️ [Contributing](Contributing)
 

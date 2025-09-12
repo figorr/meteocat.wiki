@@ -26,5 +26,5 @@ Go to:
 
 ---
 
-⬅️ [Extra Attributes](Extra-Attributes) | ➡️ [Troubleshooting](Troubleshooting)
+⬅️ [Extra Attributes](Extra-Attributes) | ➡️ [Uninstallation](Uninstallation)
 
