@@ -18,7 +18,7 @@ Go to:
 - **Regenerate assets**  
   Re-download `assets` files (`towns.json`, `stations.json`, `variables.json`, `symbols.json`, or `stations_<town_id>.json`).  
 
-> ℹ️ If the Meteocat API is unavailable, the integration will still start, and you can retry later.  
+  > ℹ️ If the Meteocat API is unavailable, the integration will still start, and you can retry later.  
 
 ## Accessing the Options Menu
 
