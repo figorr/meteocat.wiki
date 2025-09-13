@@ -1,6 +1,6 @@
 # Options
 
-You can reconfigure the Meteocat integration without reinstalling it:
+The Meteocat integration allows you to reconfigure settings without reinstalling it.
 
 Go to:  
 `Settings > Devices & Services > Meteocat > Configure`
@@ -20,11 +20,24 @@ Go to:
 
 > ℹ️ If the Meteocat API is unavailable, the integration will still start, and you can retry later.  
 
-![Options](images/options.png)
+## Accessing the Options Menu
+
+You can access the Options Menu in two ways, both inside the integration:
+
+- **Setup Options**  
+
+  ![Setup Options menu](images/setup_options.png)
+
+- **System Options**  
+
+  ![System Options menu](images/system_options.png)
+
+Once inside, you will see the following options:  
+
+![Available Options](images/options.png)
 
 📌 If you encounter issues, see [Troubleshooting](Troubleshooting).
 
 ---
 
 ⬅️ [Extra Attributes](Extra-Attributes) | ➡️ [Uninstallation](Uninstallation)
-
