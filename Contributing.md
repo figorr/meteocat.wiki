@@ -2,6 +2,8 @@
 
 We welcome contributions to Meteocat for Home Assistant! 🚀
 
+- [mcasellas](https://github.com/mcasellas) – contributed [c505f27](https://github.com/figorr/meteocat/commit/c505f27)
+
 ---
 
 ## Steps
