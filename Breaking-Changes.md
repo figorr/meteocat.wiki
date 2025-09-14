@@ -19,7 +19,8 @@ Version **3.0.0 and later** introduces a **breaking change** in how entities are
 
 To avoid issues with duplicated or unavailable entities:
 
-1. **Uninstall** the existing integration (v2.x).  
+1. **Uninstall** the existing integration (v2.x).<br>
+   🔗 See [Uninstallation](Uninstallation) for the proper way of removing prior versions.
 2. **Restart** Home Assistant.  
 3. **Install v3.0.0** and configure the integration again.  
 
