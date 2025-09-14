@@ -35,7 +35,7 @@ If you update without uninstalling first:
 
 ---
 
-## Additional notes
+## 📑 Additional notes
 
 - This change affects all entity types, including **sensors, diagnostic sensors, and alerts**.  
 - Always backup your **Home Assistant configuration** before performing major upgrades.
