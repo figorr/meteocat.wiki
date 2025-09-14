@@ -1,6 +1,8 @@
 # ⚠️ Breaking Changes in Meteocat v3.x
 
-Version **3.0.0** introduces a **breaking change** in how entities are identified.  
+Version **3.0.0 and later** introduces a **breaking change** in how entities are identified.
+
+This affects any update **from a version prior to 3.0.0** to **any version 3.x or later**.  
 This change may affect existing dashboards, automations, and scripts.
 
 ---
