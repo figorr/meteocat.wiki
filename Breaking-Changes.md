@@ -1,9 +1,10 @@
-# ⚠️ Breaking Changes in Meteocat v3.x
+## ⚠️ Breaking changes - Upgrade to 3.x or later coming from prior versions
 
 Version **3.0.0 and later** introduces a **breaking change** in how entities are identified.
 
-This affects any update **from a version prior to 3.0.0** to **any version 3.x or later**.  
-This change may affect existing dashboards, automations, and scripts.
+### ⚠️ What this affects
+- This affects any update **from a version prior to 3.0.0** to **any version 3.x or later**.  
+- This change may affect existing dashboards, automations, and scripts.
 
 ---
 
@@ -14,7 +15,7 @@ This change may affect existing dashboards, automations, and scripts.
 
 ---
 
-## Recommended upgrade procedure
+## ✅ Recommended upgrade procedure
 
 To avoid issues with duplicated or unavailable entities:
 
@@ -24,7 +25,7 @@ To avoid issues with duplicated or unavailable entities:
 
 ---
 
-## If you update directly
+## 🚨 If you update directly
 
 If you update without uninstalling first:
 
