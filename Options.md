@@ -32,9 +32,9 @@ You can access the Options Menu in two ways, both inside the integration:
 
   ![System Options menu](images/system_options.png)
 
-Once inside, you will see the following options:  
+  Once inside, you will see the following options:  
 
-![Available Options](images/options.png)
+  ![Available Options](images/options.png)
 
 📌 If you encounter issues, see [Troubleshooting](Troubleshooting).
 
