@@ -18,8 +18,11 @@ Go to:
 - **Regenerate assets**  
   Re-download `assets` files (`towns.json`, `stations.json`, `variables.json`, `symbols.json`, or `stations_<town_id>.json`).  
 
-  > ℹ️ If the Meteocat API is unavailable, the integration will still start, and you can retry later.  
+  > ℹ️ If the Meteocat API is unavailable, the integration will still start, and you can retry later.
 
+- **Update coordinates and elevation**  
+  Change the default station coordinates and elevation that were set during the first setup. So you can use your location coordinates and elevation for more accurate sun and moon data.
+  
 ## Accessing the Options Menu
 
 You can access the Options Menu in two ways, both inside the integration:

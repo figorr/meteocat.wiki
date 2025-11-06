@@ -25,6 +25,7 @@ Some sensors in the Meteocat integration provide not only a state, but also **ex
     - `Comment`: additional information provided by Meteocat  
 
   📷 Example: Alert sensor with attributes in Home Assistant  
+
   ![Alert Attributes](images/alert_rain_intensity.png)
 
 ---
@@ -40,7 +41,50 @@ There are different types of temperature sensors, and it is important to underst
   Refer to the maximum or minimum value **for the whole day**.
 
   📷 Example: Max vs Max Today attributes  
+
   ![Temperature Attributes](images/temperature_sensors.png)
+
+
+## Sun Sensors
+
+- **Sun sensor**
+
+  📷 Example: Sun sensor attributes 
+
+  ![Sun Attributes](images/sun.png)
+
+- **Sunrise sensor**
+
+  📷 Example: Sunrise attributes 
+
+  ![Sunrise Attributes](images/sunrise.png)
+
+- **Sunset sensor**
+
+  📷 Example: Sunset attributes 
+
+  ![Sunset Attributes](images/sunset.png)
+
+
+## Moon Sensors
+
+- **Moon phase sensor**
+
+  📷 Example: Moon sensor attributes 
+
+  ![Moon Attributes](images/moon.png)
+
+- **Moonrise sensor**
+
+  📷 Example: Moonrise attributes 
+
+  ![Moonrise Attributes](images/moonrise.png)
+
+- **Moonset sensor**
+
+  📷 Example: Moonset attributes 
+
+  ![Moonset Attributes](images/moonset.png)
 
 ---
 
