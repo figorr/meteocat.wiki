@@ -100,7 +100,7 @@ You can test your API Key using **Postman** or any software that allows making *
 - **Cause:** Some `assets/*.json` files are missing.  
 - **Solution:** Use the **Regenerate assets** option from the configuration menu.
 
-  ![alt](images/options.png)  
+  ![alt](images/regenerate_assets.png)  
 
 ---
 

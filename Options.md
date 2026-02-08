@@ -22,6 +22,9 @@ Go to:
 
 - **Update coordinates and elevation**  
   Change the default station coordinates and elevation that were set during the first setup. So you can use your location coordinates and elevation for more accurate sun and moon data.
+
+- **Force data update**  
+  Force de data update for just one or even for multiple options at a time. Please be aware of your quota limits, each data update will consume an API call. If you force the data update for example for hourly and daily data at the same time ... this means 2 API calls, not just one.
   
 ## Accessing the Options Menu
 
@@ -38,6 +41,34 @@ You can access the Options Menu in two ways, both inside the integration:
   Once inside, you will see the following options:  
 
   ![Available Options](images/options.png)
+
+- **Force data update process**  
+
+  ![System Options menu](images/system_options.png)
+
+  Once inside, pick up the force update data option:  
+
+  ![Available Options](images/force_data_update.png)
+
+  A reminder about the quota consumption.
+
+  ![Quota reminder](images/data_update_info.png)
+
+  Confirm you are aware of your quota limits and send the confirmation to continue with the force update process.
+
+  ![Quota reminder confirmation](images/data_update_check_and_send.png)
+
+  Pick up the data you want to force the update. You can pick up one or multiple data to force the update at the same time.
+
+  ![Force data update selection](images/data_update_selection.png)
+
+  Confirm the data you want to refresh.
+
+  ![Force data update confirmation](images/data_update_confirmation.png)
+
+  Wait until the update process finished and the success message pops up. Then click the finish button.
+
+  ![Force data update success](images/data_update_success.png)
 
 📌 If you encounter issues, see [Troubleshooting](Troubleshooting).
 
