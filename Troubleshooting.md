@@ -108,7 +108,7 @@ Where to run the curl command it depends on where Home Assistant is installed.
     📌 Important: This is an example to test lightning data.
     - Replace YOUR_API_KEY with your actual API key.
     - Replace the URL for the proper URL you want to test (towns, variables, symbols, quotas, lightning).
-    - If you want to test lightning data replace **your_region_id** and the **year/month/day**
+    - If you want to test lightning data replace **your_region_id** and the **year/month/day** (yyyy/mm/dd)
 
     This will return something like:
     - ✔️ 200 OK → Correct, you have permissions
