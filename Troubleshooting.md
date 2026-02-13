@@ -9,7 +9,7 @@
 
 #### ✅ How to check your API Key permissions
 
-You can test your API Key using **Postman** or any software that allows making **HTTP GET requests**.
+You can test your API Key using **Postman** or any software that allows making **HTTP GET requests**. If you don't want to use **Postman** you can use the **curl** command, explained below the **Postman** method.
 
 1. **Download Postman** (https://www.postman.com/downloads/) or a similar tool.  
 2. **Create a new GET request**.  
@@ -29,7 +29,7 @@ You can test your API Key using **Postman** or any software that allows making *
 
   ![alt](images/postman_symbols.png)
 
-- **Quotes:** [https://api.meteo.cat/quotes/v1/consum-actual](https://api.meteo.cat/quotes/v1/consum-actual)
+- **Quotas:** [https://api.meteo.cat/quotes/v1/consum-actual](https://api.meteo.cat/quotes/v1/consum-actual)
 
   ![alt](images/postman_quotes.png)
 
@@ -92,6 +92,60 @@ You can test your API Key using **Postman** or any software that allows making *
 
 > ℹ️ You can repeat these tests for each resource (towns, stations, variables, symbols, quotes) to check which permissions are enabled.
 
+#### ✅ Alternative to check your API Key permissions. Using the curl command.
+
+Where to run the curl command it depends on where Home Assistant is installed.
+
+- Option 1 — Home Assistant OS / Supervised / Docker (most common)
+👉 From the Terminal / Home Assistant SSH add-on
+
+    - Open Home Assistant
+    - Go to:
+    - Settings → Add-ons → Terminal & SSH
+    - Open the terminal
+    - Run: `curl -i -H "X-Api-Key: YOUR_API_KEY" https://api.meteo.cat/xdde/v1/informes/comarques/your_region_id/year/month/day`
+
+    📌 Important: This is an example to test lightning data.
+    - Replace YOUR_API_KEY with your actual API key.
+    - Replace the URL for the proper URL you want to test (towns, variables, symbols, quotas, lightning).
+    - If you want to test lightning data replace **your_region_id** and the **year/month/day**
+
+    This will return something like:
+    - ✔️ 200 OK → Correct, you have permissions
+    - ❌ 403 Forbidden → You do NOT have permissions
+    - ❌ 401 Unauthorized → Incorrect API key
+
+- Option 2 — From any PC (Windows / Linux / Mac)
+You can also do this from your computer, without using Home Assistant.
+
+    👉 On Windows (PowerShell):
+
+    `curl -Headers @{ "X-Api-Key" = "YOUR_API_KEY" } https://api.meteo.cat/xdde/v1/informes/comarques/your_region_id/year/month/day`
+
+    👉 On Windows (CMD):
+
+    `curl -H "X-Api-Key: YOUR_API_KEY" https://api.meteo.cat/xdde/v1/informes/comarques/your_region_id/year/month/day`
+
+    👉 On Linux / Mac:
+
+    `curl -i -H "X-Api-Key: YOUR_API_KEY" https://api.meteo.cat/xdde/v1/informes/comarques/your_region_id/year/month/day`
+
+    🔍 What to look for in the response
+    - ✔️ OK case:
+
+        HTTP/1.1 200 OK
+
+        ...
+
+        { JSON with data ... }
+
+    - ❌ Case WITHOUT permissions:
+
+        HTTP/1.1 403 Forbidden
+
+        {"message ":"Forbidden"}
+
+        → This confirms 100% that it's a permissions issue with the Meteocat plan, not the integration.
 
 ---
 
