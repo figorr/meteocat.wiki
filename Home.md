@@ -23,6 +23,11 @@
 
 > ℹ️ An **API Key** is required. Request one here:  
 > [Meteocat API Access](https://apidocs.meteocat.gencat.cat/documentacio/acces-ciutada-i-administracio/)
+> 
+> You should include the following plans when you ask for the API KEY, otherwise the integration would fail during setup:
+> - "Dades de la XEMA"
+> - "Dades de la XDDE"
+> - "Dades de Predicció"
 
 ---
 
