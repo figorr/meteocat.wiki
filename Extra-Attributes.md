@@ -88,6 +88,30 @@ There are different types of temperature sensors, and it is important to underst
 
 ---
 
+## Evapotranspiration (ETo) Sensors
+
+- **ETo Daily** (`eto_daily`)  
+  - **State:** accumulated reference evapotranspiration for the current UTC day (mm).  
+  - **Attributes:** `method`, `date`, `eto_daily_mm`.  
+
+- **ETo Hourly** (`eto_hourly`)  
+  - **State:** reference evapotranspiration for the latest available hour (mm/h).  
+  - **Attributes:** `method`, `date`, `eto_daily_mm`, `hourly` (full hourly series).  
+
+  Both values are computed locally from the station data already downloaded by the integration, using the **FAO-56 Penman-Monteith** method (`gardenpy-meteocat`), so they consume **no additional API quota**.
+
+### ⚠️ UTC timezone note
+
+Station (XEMA) data timestamps and the derived ETo values are based on **UTC day boundaries** (`00:00 UTC`). This means:
+
+- `eto_daily` resets to `0.00` at **00:00 UTC**, not at local midnight.  
+  In Spain that is ~**02:00** in summer (UTC+2) and ~**01:00** in winter (UTC+1).
+- The previous day's total is kept until the API publishes the first readings of the new UTC day.
+
+Keep this timezone offset in mind if you build automations around daily ETo resets.
+
+---
+
 ## Diagnostic Sensors
 
 Some diagnostic sensors also provide extra attributes:
