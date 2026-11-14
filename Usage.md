@@ -11,8 +11,14 @@ These represent real-time weather data.
 ---
 
 ## Diagnostic Sensors
-These represent API usage, limits, and diagnostic information.  
+These represent API usage, limits, diagnostic information, and API key status.  
 ![Diagnostic Sensors](images/diagnostic_sensors.png)
+
+The API key diagnostic sensors are:
+
+- **API Key Date**: issue date, with `expiry_date` and `days_until_expiry` attributes.  
+- **API Key Reminder**: whether expiry reminders are enabled.  
+- **API Key Fingerprint**: short SHA-256 fingerprint used to identify entries that share the same API key. It cannot be used to recover the original key.  
 
 ---
 

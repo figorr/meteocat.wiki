@@ -10,7 +10,11 @@ Go to:
 ## Available Options
 
 - **Update API Key and limits**  
-  Change your API Key and update plan limits at the same time.  
+  Change the API key, its issue date, the expiry reminder setting, and all API plan limits at the same time.  
+  - Leave **API Key** empty to keep the current key.  
+  - Changing the issue date recalculates the estimated expiry date and reschedules the reminder.  
+  - The reminder is disabled by default. When enabled, it creates a persistent notification 3 days before expiry and updates it when the configured date is reached. It does not force reauthentication; reauthentication is only requested when Meteocat rejects the key.  
+  - When entering a different key, set its issue date so the reminder matches the new key.  
 
 - **Update limits only**  
   Modify API plan limits, keeping the same API Key.  
@@ -26,6 +30,8 @@ Go to:
 - **Force data update**  
   Force the data update for just one or even for multiple options at a time. Please be aware of your quota limits, each data update will consume an API call. If you force the data update for example for hourly and daily data at the same time ... this means 2 API calls, not just one.
   
+> ℹ️ The **API Key Date** and **API Key Reminder** diagnostic sensors reflect the current options. Use the **API Key Fingerprint** sensor to identify entries that share the same API key.
+
 ## Accessing the Options Menu
 
 You can access the Options Menu in two ways, both inside the integration:
