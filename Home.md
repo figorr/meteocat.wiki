@@ -20,6 +20,7 @@
 - All data is property of *Servei Meteorològic de Catalunya (Meteocat)*.  
 - This project is only a tool to provide secure access to the data.  
 - Commercial use is **not allowed** without permission from the author and Meteocat.  
+- Alerts combine the official SMP API with the public SMP feed used by Meteocat's own alerts widget. The public feed does not consume API quota.
 
 > ℹ️ An **API Key** is required. Request one here:  
 > [Meteocat API Access](https://apidocs.meteocat.gencat.cat/documentacio/acces-ciutada-i-administracio/)

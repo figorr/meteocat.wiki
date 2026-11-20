@@ -29,6 +29,8 @@ Go to:
 
 - **Force data update**  
   Force the data update for just one or even for multiple options at a time. Please be aware of your quota limits, each data update will consume an API call. If you force the data update for example for hourly and daily data at the same time ... this means 2 API calls, not just one.
+
+  Selecting **Alerts** also refreshes the public SMP feed and recalculates the regional alert sensors. The public feed does not consume API quota, so this adds no extra API calls.
   
 > ℹ️ The **API Key Date** and **API Key Reminder** diagnostic sensors reflect the current options. Use the **API Key Fingerprint** sensor to identify entries that share the same API key.
 

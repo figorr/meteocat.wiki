@@ -8,7 +8,13 @@ Some sensors in the Meteocat integration provide not only a state, but also **ex
 
 - **General Alert Sensor**  
   - **State:** number of open alerts.  
-  - **Attributes:** details of each open alert, including type and description.  
+  - **Attributes:**
+    - `alert_1`, `alert_2`, ...: active alert types.
+    - `sources`: sources that contributed to the visible alerts (`api`, `public`, or both).
+    - `api_alerts`: number of visible alerts supplied by the official API.
+    - `public_alerts`: number of visible alerts supplied by the public SMP feed.
+    - `api_updated`: last update time of the API alert cache, when available.
+    - `public_updated`: last update time of the public SMP feed, when available.
 
 - **Specific Alert Sensors** (e.g. *Rain Intensity Alert*)  
   - **State:**  
@@ -19,10 +25,13 @@ Some sensors in the Meteocat integration provide not only a state, but also **ex
     - `End`: e.g. *13 September 2025, 01:59:00*  
     - `Date`: e.g. *11 September 2025*  
     - `Period`: e.g. *14:00 - 20:00*  
+    - `Source`: `api` or `public`, indicating which source supplied the selected alert.
     - `Threshold`: e.g. *Intensity > 20 mm / 30 minutes*  
     - `Level`: e.g. *1*  
     - `Hazard`: e.g. *1*  
     - `Comment`: additional information provided by Meteocat  
+
+  The integration combines the official SMP API with the public SMP feed used by Meteocat's own alerts widget. The public feed is complementary, can update earlier, and does not consume API quota. Expired alerts are discarded even if a cached JSON file still contains them.
 
   📷 Example: Alert sensor with attributes in Home Assistant  
 
