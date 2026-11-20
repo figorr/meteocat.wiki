@@ -20,6 +20,10 @@ The API key diagnostic sensors are:
 - **API Key Reminder**: whether expiry reminders are enabled.  
 - **API Key Fingerprint**: short SHA-256 fingerprint used to identify entries that share the same API key. It cannot be used to recover the original key.  
 
+The alert diagnostic sensor is:
+
+- **Public Alert Feed**: health of the public SMP feed used to complement the official alerts API. Its state is `OK` when the feed is reachable, `Degraded` after technical failures, and `Unknown` before the first query. A `404` response is normal and means there are no alerts for that day. Attributes include `last_result`, `last_success`, `last_200`, `last_error`, `last_http_status`, `http_statuses`, `consecutive_failures`, `alerts` and `cache_age_seconds`.
+
 ---
 
 ## Changing Units

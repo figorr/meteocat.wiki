@@ -131,6 +131,20 @@ Some diagnostic sensors also provide extra attributes:
   📷 Example: Diagnostic file sensor attributes  
   ![File Diagnostic Attributes](images/lightning_file.png)
 
+- **Public Alert Feed diagnostic sensor**
+  - **State:** `OK` when the public SMP feed is reachable, `Degraded` after technical failures, or `Unknown` before the first query.
+  - **404 responses are not errors:** they mean there are no alerts for that day and keep the sensor in `OK`.
+  - **Attributes:**
+    - `last_result`: `ok`, `no_alerts`, `error` or `unknown`.
+    - `last_success`: last successful feed query.
+    - `last_200`: last valid HTTP 200 response.
+    - `last_error`: last technical error, if any.
+    - `last_http_status`: last HTTP status received.
+    - `http_statuses`: HTTP statuses for the last three-day query.
+    - `consecutive_failures`: number of consecutive technical failures.
+    - `alerts`: number of alerts in the latest feed response.
+    - `cache_age_seconds`: age of the cached public feed.
+
 - **Quota-type diagnostic sensors**  
   - Attributes include:  
     - `Period`  
