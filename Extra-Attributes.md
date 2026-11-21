@@ -23,6 +23,8 @@ Some sensors in the Meteocat integration provide not only a state, but also **ex
   - **Attributes when open:**  
     - `Start`: e.g. *11 September 2025, 14:00:00*  
     - `End`: e.g. *13 September 2025, 01:59:00*  
+    - `Region start` (`inicio_comarca`): first affected period for this comarca.
+    - `Region end` (`fin_comarca`): last affected period for this comarca.
     - `Date`: e.g. *11 September 2025*  
     - `Period`: e.g. *14:00 - 20:00*  
     - `Source`: `api` or `public`, indicating which source supplied the selected alert.
@@ -31,7 +33,7 @@ Some sensors in the Meteocat integration provide not only a state, but also **ex
     - `Hazard`: e.g. *1*  
     - `Comment`: additional information provided by Meteocat  
 
-  The integration combines the official SMP API with the public SMP feed used by Meteocat's own alerts widget. The public feed is complementary, can update earlier, and does not consume API quota. Expired alerts are discarded even if a cached JSON file still contains them.
+  The integration combines the official SMP API with the public SMP feed used by Meteocat's own alerts widget. The public feed is complementary, can update earlier, and does not consume API quota. Expired alerts are discarded even if a cached JSON file still contains them. `Start` and `End` describe the global alert episode; `Region start` and `Region end` describe the first and last periods affecting your configured comarca.
 
   📷 Example: Alert sensor with attributes in Home Assistant  
 
