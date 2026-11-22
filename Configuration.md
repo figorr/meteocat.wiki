@@ -31,7 +31,13 @@ See [Usage](Usage) for the API key diagnostic sensors.
 
 The town picker is searchable: type part of the municipality name or its code to filter the list. The `+` button only lets you enter a search value; values that do not match a real municipality are rejected.
 
+The screenshots show the initial field, the filtered list while typing, and the selected municipality code.
+
 ![Town Picker](images/pick_town.png)
+
+![Town Picker filtered](images/pick_town_search.png)
+
+![Town Picker selected](images/pick_town_confirm.png)
 
 ---
 
