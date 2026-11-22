@@ -29,6 +29,8 @@ See [Usage](Usage) for the API key diagnostic sensors.
 
 ## Step 2. Pick a Town
 
+The town picker is searchable: type part of the municipality name or its code to filter the list. The `+` button only lets you enter a search value; values that do not match a real municipality are rejected.
+
 ![Town Picker](images/pick_town.png)
 
 ---
