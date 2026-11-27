@@ -123,6 +123,15 @@ Keep this timezone offset in mind if you build automations around daily ETo rese
 
 ---
 
+## UV Index
+
+Meteocat's UVI forecast uses **local civil hours**, not UTC. The documentation places
+the solar midday emphasis at **13:00 in winter** and **14:00 in summer**, and the
+integration selects the value for the current local hour. No UTC conversion is applied
+to the UVI `hour` field.
+
+---
+
 ## Diagnostic Sensors
 
 Some diagnostic sensors also provide extra attributes:
@@ -137,7 +146,7 @@ Some diagnostic sensors also provide extra attributes:
   - **State:** `OK` when the public SMP feed is reachable, `Degraded` after technical failures, or `Unknown` before the first query.
   - **404 responses are not errors:** they mean there are no alerts for that day and keep the sensor in `OK`.
   - **Attributes:**
-    - `last_result`: `ok`, `no_alerts`, `error` or `unknown`.
+    - `last_result`: `ok`, `no_alerts`, `cached`, `error` or `unknown`.
     - `last_success`: last successful feed query.
     - `last_200`: last valid HTTP 200 response.
     - `last_error`: last technical error, if any.
