@@ -109,6 +109,7 @@ The card's optional **Astronomy** tab uses these additional attributes:
   - `elevation` and `azimuth`: current solar position.
   - `latitude` / `longitude`: observer coordinates used by the sun hero globe.
   - `subsolar_latitude` / `subsolar_longitude`: geographic point where the sun is overhead, used to draw the day/night terminator.
+  - `today_positions`: 15-minute samples of elevation, azimuth and subsolar point for the current local day, used by the interactive daylight slider.
 
 - **Moon phase sensor** (`moon_phase`)
   - `next_full_moon` and `next_new_moon`: local dates of the next phases.
