@@ -107,6 +107,8 @@ The card's optional **Astronomy** tab uses these additional attributes:
   - `blue_hour_morning_end`, `golden_hour_morning_end`, `golden_hour_evening_start`, `blue_hour_evening_start`: the light-band boundaries used by the daylight cycle bar.
   - `next_sunrise` / `next_sunset`: the next event after the current time, even when today's event has already passed.
   - `elevation` and `azimuth`: current solar position.
+  - `latitude` / `longitude`: observer coordinates used by the sun hero globe.
+  - `subsolar_latitude` / `subsolar_longitude`: geographic point where the sun is overhead, used to draw the day/night terminator.
 
 - **Moon phase sensor** (`moon_phase`)
   - `next_full_moon` and `next_new_moon`: local dates of the next phases.
