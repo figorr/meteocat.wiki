@@ -112,7 +112,7 @@ The card's optional **Astronomy** tab uses these additional attributes:
   - `today_positions`: 15-minute samples of elevation, azimuth and subsolar point for the current local day, used by the interactive daylight slider.
 
 - **Moon phase sensor** (`moon_phase`)
-  - `next_full_moon` and `next_new_moon`: local dates of the next phases.
+  - `next_full_moon`, `next_new_moon`, `next_first_quarter` and `next_last_quarter`: local dates of the next phases.
   - `illuminated_percentage`: current illuminated fraction.
   - `moonrise_current` / `moonset_current`: the rise/set pair for the current lunar cycle, which may cross midnight. The card uses this pair for the moon arc.
 
