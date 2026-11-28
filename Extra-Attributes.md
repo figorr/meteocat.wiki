@@ -114,6 +114,7 @@ The card's optional **Astronomy** tab uses these additional attributes:
 - **Moon phase sensor** (`moon_phase`)
   - `next_full_moon` and `next_new_moon`: local dates of the next phases.
   - `illuminated_percentage`: current illuminated fraction.
+  - `moonrise_current` / `moonset_current`: the rise/set pair for the current lunar cycle, which may cross midnight. The card uses this pair for the moon arc.
 
 These attributes are additive; the existing flat solar event attributes and moon rise/set sensors remain available.
 
