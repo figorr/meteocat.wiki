@@ -97,6 +97,22 @@ There are different types of temperature sensors, and it is important to underst
 
   ![Moonset Attributes](images/moonset.png)
 
+### Astronomy attributes
+
+The card's optional **Astronomy** tab uses these additional attributes:
+
+- **Sun position sensor** (`sun`)
+  - `today`: today's solar events (`dawn_*`, `sunrise`, `noon`, `sunset`, `dusk_*`, `midnight`) and `daylight_duration`.
+  - `tomorrow`: the same block for tomorrow.
+  - `next_sunrise` / `next_sunset`: the next event after the current time, even when today's event has already passed.
+  - `elevation` and `azimuth`: current solar position.
+
+- **Moon phase sensor** (`moon_phase`)
+  - `next_full_moon` and `next_new_moon`: local dates of the next phases.
+  - `illuminated_percentage`: current illuminated fraction.
+
+These attributes are additive; the existing flat solar event attributes and moon rise/set sensors remain available.
+
 ---
 
 ## Evapotranspiration (ETo) Sensors
