@@ -104,6 +104,7 @@ The card's optional **Astronomy** tab uses these additional attributes:
 - **Sun position sensor** (`sun`)
   - `today`: today's solar events (`dawn_*`, `sunrise`, `noon`, `sunset`, `dusk_*`, `midnight`) and `daylight_duration`.
   - `tomorrow`: the same block for tomorrow.
+  - `blue_hour_morning_end`, `golden_hour_morning_end`, `golden_hour_evening_start`, `blue_hour_evening_start`: the light-band boundaries used by the daylight cycle bar.
   - `next_sunrise` / `next_sunset`: the next event after the current time, even when today's event has already passed.
   - `elevation` and `azimuth`: current solar position.
 
