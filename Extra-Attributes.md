@@ -97,6 +97,27 @@ There are different types of temperature sensors, and it is important to underst
 
   ![Moonset Attributes](images/moonset.png)
 
+### Astronomy attributes
+
+The card's optional **Astronomy** tab uses these additional attributes:
+
+- **Sun position sensor** (`sun`)
+  - `today`: today's solar events (`dawn_*`, `sunrise`, `noon`, `sunset`, `dusk_*`, `midnight`) and `daylight_duration`.
+  - `tomorrow`: the same block for tomorrow.
+  - `blue_hour_morning_end`, `golden_hour_morning_end`, `golden_hour_evening_start`, `blue_hour_evening_start`: the light-band boundaries used by the daylight cycle bar.
+  - `next_sunrise` / `next_sunset`: the next event after the current time, even when today's event has already passed.
+  - `elevation` and `azimuth`: current solar position.
+  - `latitude` / `longitude`: observer coordinates used by the sun hero globe.
+  - `subsolar_latitude` / `subsolar_longitude`: geographic point where the sun is overhead, used to draw the day/night terminator.
+  - `today_positions`: 15-minute samples of elevation, azimuth and subsolar point for the current local day, used by the interactive daylight slider.
+
+- **Moon phase sensor** (`moon_phase`)
+  - `next_full_moon`, `next_new_moon`, `next_first_quarter` and `next_last_quarter`: local dates of the next phases.
+  - `illuminated_percentage`: current illuminated fraction.
+  - `moonrise_current` / `moonset_current`: the rise/set pair for the current lunar cycle, which may cross midnight. The card uses this pair for the moon arc.
+
+These attributes are additive; the existing flat solar event attributes and moon rise/set sensors remain available.
+
 ---
 
 ## Evapotranspiration (ETo) Sensors
