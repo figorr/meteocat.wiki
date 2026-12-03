@@ -97,6 +97,8 @@ There are different types of temperature sensors, and it is important to underst
 
   ![Moonset Attributes](images/moonset.png)
 
+![Meteocat Card Astronomy tab](images/astronomy_tab.png)
+
 ### Astronomy attributes
 
 The card's optional **Astronomy** tab uses these additional attributes:
