@@ -178,7 +178,7 @@ Some diagnostic sensors also provide extra attributes:
     - `last_http_status`: last HTTP status received.
     - `http_statuses`: HTTP statuses for the last three-day query.
     - `consecutive_failures`: number of consecutive technical failures.
-    - `alerts`: number of unique alert episodes in the latest feed, after removing duplicates repeated across the daily files.
+    - `alerts`: number of unique alert episodes in the latest feed, after removing duplicates repeated across the daily files and keeping the newest emission.
     - `region_id`: configured comarca identifier.
     - `region_name`: configured comarca name.
     - `alerts_region`: unique feed alerts that affect the configured comarca, including periods that start later.
