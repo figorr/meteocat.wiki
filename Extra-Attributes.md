@@ -16,6 +16,8 @@ Some sensors in the Meteocat integration provide not only a state, but also **ex
     - `api_updated`: last update time of the API alert cache, when available.
     - `public_updated`: last update time of the public SMP feed, when available.
 
+  The sensor keeps one entry per meteor: duplicate episodes, or several alerts of the same type, count as one. `public_alerts` and `api_alerts` therefore count meteor types, not raw feed entries. Use `alerts_region` on the Public Alert Feed diagnostic sensor for a raw, per-comarca episode count.
+
 - **Specific Alert Sensors** (e.g. *Rain Intensity Alert*)  
   - **State:**  
     - `"Open"` → the alert is active.  
@@ -183,7 +185,7 @@ Some diagnostic sensors also provide extra attributes:
     - `alerts_region_meteors`: number of distinct meteor types among those alerts.
     - `cache_age_seconds`: age of the cached public feed.
 
-  The region alert sensor remains the source for active, de-duplicated alerts merged from the API and the public feed. `alerts_region` is a raw feed count: it can be higher because it includes future periods and does not merge the API.
+  The region alert sensor remains the source for active, de-duplicated alerts merged from the API and the public feed. `alerts_region` is a raw feed count: it can be higher because it includes future periods and does not merge the API. `alerts_region` counts episodes; `alerts_region_meteors` counts distinct meteor types among them.
 
 - **Quota-type diagnostic sensors**  
   - Attributes include:  
