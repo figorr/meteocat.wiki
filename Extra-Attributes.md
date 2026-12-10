@@ -176,8 +176,14 @@ Some diagnostic sensors also provide extra attributes:
     - `last_http_status`: last HTTP status received.
     - `http_statuses`: HTTP statuses for the last three-day query.
     - `consecutive_failures`: number of consecutive technical failures.
-    - `alerts`: number of alerts in the latest feed response.
+    - `alerts`: number of unique alert episodes in the latest feed, after removing duplicates repeated across the daily files.
+    - `region_id`: configured comarca identifier.
+    - `region_name`: configured comarca name.
+    - `alerts_region`: unique feed alerts that affect the configured comarca, including periods that start later.
+    - `alerts_region_meteors`: number of distinct meteor types among those alerts.
     - `cache_age_seconds`: age of the cached public feed.
+
+  The region alert sensor remains the source for active, de-duplicated alerts merged from the API and the public feed. `alerts_region` is a raw feed count: it can be higher because it includes future periods and does not merge the API.
 
 - **Quota-type diagnostic sensors**  
   - Attributes include:  
